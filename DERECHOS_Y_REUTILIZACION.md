@@ -10,7 +10,7 @@ No atribuye al autor derechos sobre el juego, sus textos de origen, sus personaj
 
 ## Uso del parche
 
-Se permite utilizar la distribución oficial del parche para instalar la traducción y restaurar los archivos en una copia propia y compatible del juego, para uso personal. El parche no incluye el juego ni concede una licencia para utilizarlo.
+En la medida en que el proyecto pueda conceder ese permiso sobre sus propias aportaciones, se permite utilizar la distribución oficial del parche para instalar la traducción y restaurar los archivos en una copia propia y compatible del juego, para uso personal. El parche no incluye el juego ni concede una licencia para utilizarlo.
 
 Esta autorización de uso personal no concede una licencia general para copiar, publicar, modificar, redistribuir, vender o incorporar a otros proyectos las aportaciones propias del autor. Para esos usos se necesita su autorización expresa previa. Dar crédito al autor no sustituye esa autorización.
 
@@ -27,3 +27,7 @@ Los textos de la traducción parten del inglés original del juego, no de una tr
 Para solicitar permiso de reutilización de las aportaciones propias, contacta con el autor a través de los canales disponibles en su [perfil de GitHub](https://github.com/rubocopter) o su [página de Ko-fi](https://ko-fi.com/onitaku). Describe qué material quieres utilizar, con qué finalidad y dónde se distribuiría.
 
 Este proyecto es una traducción no oficial de **Fatal Frame: Mask of the Lunar Eclipse**. Los nombres y las marcas se utilizan únicamente para identificar el juego al que se aplica el parche; no implican afiliación ni aprobación de sus titulares.
+
+## Límites de este aviso
+
+El paquete utiliza recursos modificados del juego; la exigencia de una copia legítima y la ausencia del ejecutable no constituyen por sí mismas una autorización de los titulares para distribuir obras derivadas. No se afirma disponer de tal autorización. Este aviso no restringe excepciones legales, licencias independientes de terceros ni los permisos de consulta y fork dentro del servicio establecidos por los [términos de GitHub](https://docs.github.com/es/site-policy/github-terms/github-terms-of-service).
